@@ -1,0 +1,12 @@
+.deps/
+.lib/
+.work/
+.ipynb_checkpoints/
+distribusi.png
+matriks.png
+~$*
+.venv/
+__pycache__/
+*.pyc
+.env
+/Laporan_Kelompok_6.docx

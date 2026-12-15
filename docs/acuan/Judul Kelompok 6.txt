@@ -1,0 +1,1 @@
+Klasifikasi Gangguan Tidur Berdasarkan Karakteristik Gaya Hidup dan Kesehatan Menggunakan Weighted K-Nearest Neighbor dengan Optimasi Nilai K.
