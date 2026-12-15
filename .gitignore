@@ -2,8 +2,7 @@
 .lib/
 .work/
 .ipynb_checkpoints/
-distribusi.png
-matriks.png
+/outputs/
 ~$*
 .venv/
 __pycache__/

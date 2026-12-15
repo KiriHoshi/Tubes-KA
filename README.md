@@ -33,6 +33,6 @@ Buka Kelompok_6.ipynb di Jupyter atau VS Code dengan folder data di sebelah note
 4. Bandingkan F1 makro empat skenario. Bahas hasil K tetap dan kesalahan insomnia.
 5. Jalankan demo terakhir. Ubah fitur pada example dan amati perubahan suara tetangga. K final 11 dipilih dari seluruh data untuk demo.
 
-Sumber data [Kaggle](https://www.kaggle.com/datasets/uom190346a/sleep-health-and-lifestyle-dataset). Simpan label None sebagai teks. Dua gambar PNG akan dibuat saat menjalankan ulang.
+Sumber data [Kaggle](https://www.kaggle.com/datasets/uom190346a/sleep-health-and-lifestyle-dataset). Simpan label None sebagai teks. Notebook membuat folder `outputs/` untuk menyimpan grafik distribusi (`distribusi.png`) dan matriks kebingungan (`matriks.png`). Kedua grafik juga tersedia di dalam notebook.
 
 Sebelum pengumpulan, lengkapi afiliasi dan email korespondensi pada laporan dan cocokkan dengan templat resmi JASMINE. Notebook dan laporan merupakan dua berkas utama.
